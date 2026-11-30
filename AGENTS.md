@@ -4,13 +4,13 @@ This file provides guidance to coding agents when working with code in this repo
 ## Build & Test Commands
 
 ```bash
-swift package update && swift build 2>&1 | xcsift
-swift package update && swift test 2>&1 | xcsift
+swift package update && swift build
+swift package update && swift test
 
 # Run a single test (Swift Testing filter syntax)
-swift test --filter "SemanticString Tests/Empty initialization" 2>&1 | xcsift
+swift test --filter "SemanticString Tests/Empty initialization"
 # Or by symbol name
-swift test --filter SemanticStringTests 2>&1 | xcsift
+swift test --filter SemanticStringTests
 ```
 
 - Swift tools version: **6.2** — strict concurrency is on, so every public type must be `Sendable`.
